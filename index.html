@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Renato</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- fonte externa do Google Fonts (aula 02) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- topo da página: nome, menu e botão -->
+    <header>
+        <!-- nome da página com duas cores (aula 10) -->
+        <div class="nome">
+            <span class="n1">Pet</span>
+            <span class="n2">Renato</span>
+        </div>
+
+        <!-- menu: nav > ul > li > a -->
+        <nav>
+            <ul>
+                <li><a class="link-menu" href="index.html">Home</a></li>
+                <li><a class="link-menu" href="#sobre">Sobre</a></li>
+                <li><a class="link-menu" href="servicos.html">Serviços</a></li>
+                <li><a class="link-menu" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button class="botao-login">Login</button>
+    </header>
+
+    <!-- meio da página -->
+    <main>
+        <img src="./img/logo.png" alt="logo pet" class="logo">
+
+        <div class="texto">
+            <h1 class="titulo">Cuidado e carinho para o seu melhor amigo</h1>
+            <h2 class="subtitulo">Banho, tosa, ração e vacinas em um só lugar</h2>
+            <p class="paragrafo">
+                No Pet Renato o seu pet é tratado como da família. Temos banho e tosa com produtos
+                de qualidade, ração das melhores marcas e vacinação em dia, tudo com muito
+                carinho e atenção. Clique em explorar e conheça alguns dos nossos clientes de quatro patas!
+            </p>
+            <!-- ao clicar, chama a API de fotos de cachorro (aula 05) -->
+            <button class="botao-explorar" onclick="imagemAPI()">Explorar</button>
+        </div>
+    </main>
+
+    <!-- imagem que vem da API (aula 06: saiu de dentro do main) -->
+    <div class="div-cachorro">
+        <img src="" alt="foto aleatória de cachorro" class="img-cachorro">
+    </div>
+
+    <!-- seção do vídeo (aula 12) -->
+    <section class="sobre" id="sobre">
+        <h1 class="titulo-video">Sobre o Pet Renato</h1>
+        <iframe class="video" width="426" height="240" src="https://www.youtube.com/embed/H9-PWEG3TFQ"
+            title="Como dar banho em cachorro em casa" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <!-- contato (aula 13) -->
+    <div class="contato" id="contato">
+        <h2>Contato</h2>
+        <p>WhatsApp: <a href="https://wa.me/5544999999999" target="_blank">(44) 99999-9999</a></p>
+        <p>E-mail: petrenato@gmail.com</p>
+        <p>Endereço: <a href="https://www.google.com/maps/search/?api=1&query=Colegio+Estadual+Darcy+Jose+Costa+Campo+Mourao+PR"
+                target="_blank">(abrir mapa)</a> Campo Mourão - PR</p>
+        <p>Horário: segunda a sexta, das 9h às 18h</p>
+    </div>
+
+    <!-- rodapé -->
+    <footer>
+        <p>&copy; 2026 Renato Gabriel</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

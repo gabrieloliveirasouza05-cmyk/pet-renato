@@ -1,0 +1,319 @@
+/* ===== Configurações padrão (aula 02) ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ===== Topo / menu (aulas 02, 03 e 10) ===== */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f8f9fa;
+    margin: 0 0 30px 0;
+    padding: 30px 0 20px 0;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.nome {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.n1 {
+    color: #333333;
+}
+
+.n2 {
+    color: #4c1263;
+}
+
+nav {
+    display: inline-block;
+}
+
+li {
+    display: inline-block;
+    list-style: none;
+}
+
+a {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 28px;
+    margin: 0 20px 0 0;
+    cursor: pointer;
+    color: #333333;
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 0.6;
+    transition: opacity 0.3s;
+}
+
+.botao-login {
+    width: 130px;
+    height: 38px;
+    border-radius: 20px;
+    background: #4c1263;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: #f2f2f2;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.botao-login:hover {
+    opacity: 0.8;
+}
+
+/* ===== Meio da página: logo + texto (aulas 03, 04 e 06) ===== */
+main {
+    text-align: center;
+}
+
+.logo {
+    width: 40%;
+    max-width: 430px;
+    margin: 0 5%;
+    vertical-align: middle;
+    border-radius: 20px;
+}
+
+.texto {
+    width: 40%;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 0 0 5%;
+    text-align: left;
+    max-width: 500px;
+}
+
+.titulo {
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 700;
+    color: #333333;
+}
+
+.subtitulo {
+    font-size: 24px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #333333;
+    margin-top: 10px;
+}
+
+.paragrafo {
+    font-size: 16px;
+    line-height: 24px;
+    color: #545454;
+    text-align: justify;
+    margin: 20px 0 30px 0;
+}
+
+.botao-explorar {
+    width: 180px;
+    height: 50px;
+    cursor: pointer;
+    background: #ff8c42;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: opacity 0.3s;
+}
+
+.botao-explorar:hover {
+    opacity: 0.8;
+}
+
+/* ===== Imagem da API (aulas 05 e 06) ===== */
+.img-cachorro {
+    display: block;
+    width: 70%;
+    max-width: 640px;
+    height: 450px;
+    object-fit: cover;
+    margin: 60px auto 30px auto;
+    border-radius: 15px;
+}
+
+/* ===== Seção do vídeo (aula 12) ===== */
+.sobre {
+    padding: 40px 0;
+    background: #f4f4f4;
+}
+
+.titulo-video {
+    text-align: center;
+    margin-bottom: 16px;
+    font-size: 30px;
+    color: #4c1263;
+}
+
+.video {
+    display: block;
+    margin: 0 auto 0 auto;
+    width: 70%;
+    max-width: 640px;
+    height: 360px;
+    border-radius: 15px;
+    /* tirar a borda preta do vídeo */
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+/* ===== Cards de serviços (aulas 07, 08 e 09) ===== */
+.servicos {
+    padding: 10px 0 60px 0;
+}
+
+.lista-servicos {
+    display: block;
+    width: 220px;
+    text-decoration: none;
+    color: #333333;
+    border: 2px solid #333333;
+    margin: 0 30px;
+    padding: 20px 0;
+    border-radius: 15px;
+    transition: box-shadow 0.5s, transform 0.2s;
+}
+
+.lista-servicos:hover {
+    box-shadow: 0 0 10px rgba(76, 18, 99, 0.4);
+    transform: translateY(-8px);
+    opacity: 1;
+}
+
+.h2-servicos {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.img-card {
+    width: 70%;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+.precos {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* botão de agendar pelo WhatsApp (aula 11) */
+.agenda {
+    width: 230px;
+    height: 48px;
+    border-radius: 10px;
+    background: #25d366;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    cursor: pointer;
+    margin-bottom: 40px;
+    transition: transform 0.2s;
+}
+
+.agenda:hover {
+    transform: scale(1.02);
+}
+
+/* ===== Contato (aula 13) ===== */
+.contato {
+    width: 260px;
+    margin: 40px auto 0 auto;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 3px solid #4c1263;
+}
+
+.contato p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.contato a {
+    color: #4c1263;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* ===== Rodapé (aula 04) ===== */
+footer {
+    text-align: center;
+    background: #333333;
+    color: #f2f2f2;
+    padding: 30px 0 50px 0;
+    font-size: 14px;
+    margin-top: 50px;
+}
+
+/* ===== Celular (aulas 04, 06, 09, 10 e 12) ===== */
+@media (max-width: 768px) {
+    header {
+        margin: 0 0 20px 0;
+        text-align: center;
+        width: 100%;
+    }
+
+    .nome {
+        display: none;
+    }
+
+    a {
+        font-size: 16px;
+        margin: 0 5px 0 0;
+    }
+
+    .botao-login {
+        width: 90px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    .logo {
+        display: block;
+        width: 60%;
+        margin: 0 auto 20px auto;
+    }
+
+    .texto {
+        width: 80%;
+        margin: 0;
+        text-align: center;
+    }
+
+    .titulo {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .img-cachorro {
+        width: 85%;
+        max-height: 250px;
+    }
+
+    .video {
+        width: 90%;
+    }
+
+    .lista-servicos {
+        margin: 17px 10px;
+        padding: 6px 0;
+    }
+
+    .h2-servicos {
+        font-size: 22px;
+        font-weight: 400;
+    }
+}
